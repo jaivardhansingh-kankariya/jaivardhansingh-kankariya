@@ -52,10 +52,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jaivardhansingh-kankariya&show_icons=true&hide_border=true&title_color=ffffff&text_color=cccccc&icon_color=ffffff&bg_color=0d1117" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=jaivardhansingh-kankariya&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="GitHub contribution streak" />
+<img src="./profile/stats.svg" height="180" alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaivardhansingh-kankariya&layout=compact&hide_border=true&title_color=ffffff&text_color=cccccc&bg_color=0d1117" alt="Most used languages" />
+<img src="./profile/top-langs.svg" height="180" alt="Most Used Languages" />
+
+<img src="https://streak-stats.demolab.com?user=jaivardhansingh-kankariya&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="GitHub Streak" />
 
 </div>
 
