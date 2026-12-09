@@ -6,7 +6,7 @@
 ### Building the web, one project at a time. Learning today, engineering tomorrow.
 
 [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaivardhansingh-kankariya)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/jaivardhan-singh-rathore-21a21b376)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaivardhan-singh-rathore-21a21b376)
 [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaivardhansingh5143@gmail.com)
 
 </div>
